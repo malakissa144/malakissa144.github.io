@@ -120,7 +120,7 @@ h1 span { color: var(--pink-dark); }
 .card-top { display: flex; justify-content: center; align-items: center; gap: 8px; font-size: .78rem; color: var(--muted); }
 .status-dot { width: 8px; height: 8px; background: #64b587; border-radius: 50%; box-shadow: 0 0 0 6px rgba(100,181,135,.12); }
 .monogram { width: 122px; height: 122px; display:grid; place-items:center; border-radius: 35px; margin: 46px auto 24px; background: linear-gradient(145deg, #fde5ee, #efb2ca); color: var(--rose); font: 700 4rem "Playfair Display",serif; box-shadow: inset 0 0 0 1px white, 0 18px 30px rgba(168,63,106,.15); }
-.profile-image { width:122px; height:122px; display:block; object-fit:cover; object-position:center; border-radius:35px; margin:46px auto 24px; border:3px solid rgba(255,255,255,.9); box-shadow:0 18px 30px rgba(168,63,106,.18); }
+.profile-image { width:180px; height:180px; display:block; object-fit:cover; object-position:center; border-radius:35px; margin:30px auto 24px; border:3px solid rgba(255,255,255,.9); box-shadow:0 18px 30px rgba(168,63,106,.18);}
 .profile-card h2 { font: 700 2rem "Playfair Display",serif; }
 .profile-card > p { color: var(--muted); margin-top: 6px; }
 .mini-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 36px; }
@@ -165,14 +165,6 @@ h1 span { color: var(--pink-dark); }
 .project-number { font:700 1.2rem "Playfair Display",serif; color:var(--pink); }
 .project-type { color:var(--pink-dark); font-size:.78rem; text-transform:uppercase; letter-spacing:.13em; font-weight:700; }
 .project-content h3 { font:700 clamp(1.7rem,3vw,2.7rem) "Playfair Display",serif; margin:10px 0 16px; }
-.project-content h3 .lifelink-name {
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:1em;
-  font-style:italic;
-  font-weight:700;
-  letter-spacing:-.02em;
-  color:var(--text);
-}
 .project-content > p:not(.project-type) { color:var(--muted); max-width:700px; }
 .project-tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:22px; }
 .project-visual { min-height:290px; background:linear-gradient(145deg,#fff,#fbe4ed); border:1px solid white; border-radius:24px; padding:22px; box-shadow:inset 0 0 0 1px var(--border); }
